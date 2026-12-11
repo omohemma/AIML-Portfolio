@@ -1,5 +1,7 @@
 ﻿# ReneWind Turbine Failure Prediction
 
+**Result:** A neural network catches 242 of 282 generator failures (85.8% recall) with 11 false alarms in 5,000 test cases.
+
 ## Overview
 
 Deep learning classification project for predictive maintenance in wind turbines. The project uses sensor-derived features to predict generator failure and help reduce operational downtime.

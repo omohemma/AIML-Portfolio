@@ -1,5 +1,7 @@
 ﻿# EasyVisa Approval Prediction
 
+**Result:** Tuned AdaBoost reaches 0.82 F1 and 84.9% recall on test data.
+
 ## Overview
 
 Classification project using ensemble methods and model tuning to predict visa application certification outcomes. The project focuses on identifying the applicant and employer attributes that influence approval decisions.

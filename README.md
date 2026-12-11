@@ -12,12 +12,12 @@ https://omohemma.github.io/AIML-Portfolio/
 
 | Project | Area | Tools | Status |
 |---|---|---|---|
-| [FoodHub Order Analysis](projects/foodhub-order-analysis/) | Python, EDA, business analysis | Python, pandas, seaborn | Complete |
+| [Healthcare RAG Question Answering](projects/healthcare-rag-question-answering/) | NLP, GenAI, RAG | Python, LangChain, embeddings, LLM prompting | Complete |
+| [ExtraaLearn Lead Conversion Deployment](projects/extraalearn-lead-conversion-deployment/) | ML deployment, lead scoring | Flask, Streamlit, Docker, scikit-learn | Complete |
+| [ReneWind Turbine Failure Prediction](projects/renewind-turbine-failure-prediction/) | Neural networks, predictive maintenance | Python, TensorFlow/Keras | Complete |
 | [AllLife Bank Personal Loan Prediction](projects/alllife-bank-personal-loan-prediction/) | Supervised ML, classification | Python, scikit-learn, decision trees | Complete |
 | [EasyVisa Approval Prediction](projects/easyvisa-approval-prediction/) | Ensemble ML, model tuning | Python, scikit-learn, XGBoost | Complete |
-| [ReneWind Turbine Failure Prediction](projects/renewind-turbine-failure-prediction/) | Neural networks, predictive maintenance | Python, TensorFlow/Keras | Complete |
-| [ExtraaLearn Lead Conversion Deployment](projects/extraalearn-lead-conversion-deployment/) | ML deployment, lead scoring | Flask, Streamlit, Docker, scikit-learn | Complete |
-| [Healthcare RAG Question Answering](projects/healthcare-rag-question-answering/) | NLP, GenAI, RAG | Python, LangChain, embeddings, LLM prompting | Complete |
+| [FoodHub Order Analysis](projects/foodhub-order-analysis/) | Python, EDA, business analysis | Python, pandas, seaborn | Complete |
 
 ## Repository Structure
 

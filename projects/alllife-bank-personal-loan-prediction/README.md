@@ -1,5 +1,7 @@
 ﻿# AllLife Bank Personal Loan Prediction
 
+**Result:** A post-pruned decision tree reaches 98.4% accuracy and 0.92 F1 on test data; income is the top predictor.
+
 ## Overview
 
 Supervised machine learning project to predict whether a liability customer is likely to purchase a personal loan. The project supports targeted marketing and helps the bank focus outreach on customers with the highest conversion potential.
