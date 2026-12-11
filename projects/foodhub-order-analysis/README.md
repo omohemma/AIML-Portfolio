@@ -1,5 +1,7 @@
 ﻿# FoodHub Order Analysis
 
+**Result:** Analysis of 1,898 orders from 178 restaurants, with recommendations on ratings, delivery delays and promotions.
+
 ## Overview
 
 Exploratory data analysis project for FoodHub, a food aggregator platform. The analysis studies customer orders, restaurant performance, cuisine demand, order costs, ratings, preparation time, and delivery time to identify business improvement opportunities.

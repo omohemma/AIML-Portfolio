@@ -1,5 +1,7 @@
 ﻿# Healthcare RAG Question Answering
 
+**Result:** Answers clinical questions from the 4,114-page Merck Manual using Mistral-7B, with an AI model scoring each answer for accuracy (groundedness) and relevance.
+
 ## Overview
 
 GenAI and NLP project that builds a retrieval-augmented question answering workflow for healthcare-style questions. The notebook explores document loading, chunking, embeddings, retrieval, prompt design, and LLM response generation.

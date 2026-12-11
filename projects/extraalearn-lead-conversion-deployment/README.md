@@ -1,5 +1,7 @@
 ﻿# ExtraaLearn Lead Conversion Deployment
 
+**Result:** Tuned AdaBoost scores leads at 86.4% accuracy and 76.9% F1 on test data, served through a Flask API and Streamlit app with Dockerfiles.
+
 ## Overview
 
 End-to-end machine learning deployment project for predicting whether an ExtraaLearn lead is likely to convert. The project includes model training, serialized model artifacts, a Flask backend API, and a Streamlit frontend.
